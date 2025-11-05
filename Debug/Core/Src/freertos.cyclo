@@ -1,0 +1,5 @@
+../Core/Src/freertos.c:87:6:MX_FREERTOS_Init	1
+../Core/Src/freertos.c:136:6:AppTask_Main	3
+../Core/Src/freertos.c:167:6:AppTimer_Periodic	1
+../Core/Src/freertos.c:177:6:AppTimer_Once	1
+../Core/Src/freertos.c:186:5:__io_putchar	1
